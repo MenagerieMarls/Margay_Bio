@@ -1,2 +1,6 @@
-# DNI List!
-Pedofiles, Etc!
+# WELCOME!
+
+Random fact
+
+# DNI List
+Pedofiles, etc!
