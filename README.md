@@ -1,2 +1,2 @@
 # DNI List!
-# - Pedofiles, Etc!
+Pedofiles, Etc!
